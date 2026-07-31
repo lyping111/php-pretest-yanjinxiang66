@@ -20,5 +20,6 @@ insert into product(receiving_Date,tracking_Number,product_Name,cbm,weight) valu
 -- alter table product drop column employees;
 -- alter table product modify weight varchar(50);
 -- alter table product change cbm cubic_meter varchar(100);  
+-- select id, receiving_Date from product order by id desc; --asc
 
 -- drop table products;
